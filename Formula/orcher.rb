@@ -1,25 +1,25 @@
 class Orcher < Formula
-  desc "The ORCHER command-line interface: run an engine, start and inspect workflows, on your machine or in ORCHER Cloud"
+  desc "The ORCHER command-line interface: run an engine, start and inspect workflows, on your machine or a self-hosted server"
   homepage "https://github.com/orcher-io"
-  version "0.1.6"
+  version "0.1.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.6/orcher-aarch64-apple-darwin.tar.xz"
-      sha256 "7e4a7aa1e130b744418ab0c03ec87d8c0c24e5deeb194a09596a446e30b2b397"
+      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-aarch64-apple-darwin.tar.xz"
+      sha256 "4489738524f8a74671c063735afa18a7ca4009d9d374940b875f041248a205d4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.6/orcher-x86_64-apple-darwin.tar.xz"
-      sha256 "4e317729a9c7a516410d9739784a9dbe558a94a49f456da130310c4b9c022466"
+      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-x86_64-apple-darwin.tar.xz"
+      sha256 "fc745c50bb9958ffb8630cec176a9670eb4fbf9a9ec072d06a39bf70a5691bd1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.6/orcher-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5c6a7d56bc1d5949de40c6ce9ef7c5c410e70a1b08ae69ccef622679f43517d6"
+      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "09cc9a893cd29292d49e3dc7fe729c1f8ed0c93361b5532855c10710e8ae814b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.6/orcher-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "502e5ba63526b970b03d26b8235513294d3fbe66412227895a65b30e053e59d7"
+      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2c4e7c334596cf11a602ba5d1711150763c204a2852a353dfb28112afb8cd93c"
     end
   end
   license "Apache-2.0"
