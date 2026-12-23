@@ -25,7 +25,7 @@ jobs:
         os: [macos-15, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Find the formulae
         id: formulae
@@ -37,7 +37,7 @@ jobs:
 
       - name: Set up Homebrew
         if: steps.formulae.outputs.names != '' && runner.os == 'Linux'
-        uses: Homebrew/actions/setup-homebrew@main
+        uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # main
 
       - name: Install and test from this checkout
         if: steps.formulae.outputs.names != ''
