@@ -1,25 +1,25 @@
 class Orcher < Formula
   desc "The ORCHER command-line interface: run an engine, start and inspect workflows, on your machine or a self-hosted server"
   homepage "https://github.com/orcher-io"
-  version "0.1.7"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-aarch64-apple-darwin.tar.xz"
-      sha256 "4489738524f8a74671c063735afa18a7ca4009d9d374940b875f041248a205d4"
+      url "https://github.com/orcher-io/cli/releases/download/v0.2.0/orcher-aarch64-apple-darwin.tar.xz"
+      sha256 "9f048e4ed99a2f80c285eb812528f96ef426a6d408c731e697a780c3d7df608e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-x86_64-apple-darwin.tar.xz"
-      sha256 "fc745c50bb9958ffb8630cec176a9670eb4fbf9a9ec072d06a39bf70a5691bd1"
+      url "https://github.com/orcher-io/cli/releases/download/v0.2.0/orcher-x86_64-apple-darwin.tar.xz"
+      sha256 "6f47d3f39ad3ac1bd8c6ae3a8bd2ec8adf7ccca754c8762bdd6f3e03b86f017f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "09cc9a893cd29292d49e3dc7fe729c1f8ed0c93361b5532855c10710e8ae814b"
+      url "https://github.com/orcher-io/cli/releases/download/v0.2.0/orcher-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ec2fdbbf71882103e14857f64e759355a6e5c7940cf0404b65c6e2ee3080e8fb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2c4e7c334596cf11a602ba5d1711150763c204a2852a353dfb28112afb8cd93c"
+      url "https://github.com/orcher-io/cli/releases/download/v0.2.0/orcher-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b5ee6bc91d09197276fe1a853ceb133421994894dc7576c46c05498a4b612341"
     end
   end
   license "Apache-2.0"
