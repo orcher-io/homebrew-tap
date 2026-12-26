@@ -13,6 +13,7 @@
 <div>
   <a href="https://github.com/orcher-io/homebrew-tap/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/orcher-io/homebrew-tap/test.yml?branch=main&style=flat-square&labelColor=0a0a0a&color=04B385&logo=github&logoColor=white&label=formula" alt="Formula test"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-38BDF0?style=flat-square&labelColor=0a0a0a" alt="Apache 2.0"></a>
+  <a href="https://discord.gg/38gKYBUqjZ"><img src="https://img.shields.io/badge/chat-Discord-04B385?style=flat-square&labelColor=0a0a0a&logo=discord&logoColor=white" alt="Discord"></a>
 </div>
 
 <br />
